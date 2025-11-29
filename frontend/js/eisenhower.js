@@ -1,0 +1,1 @@
+const Eisenhower = { render(){ /* placeholder */ } };
